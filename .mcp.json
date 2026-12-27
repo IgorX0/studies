@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "repo-insight": {
+      "type": "stdio",
+      "command": "C:\\dev\\repo-insight-mcp\\.venv\\Scripts\\python.exe",
+      "args": [
+        "C:\\dev\\repo-insight-mcp\\server.py"
+      ],
+      "env": {
+        "REPO_PATH": "C:\\dev\\studies"
+      }
+    }
+  }
+}
